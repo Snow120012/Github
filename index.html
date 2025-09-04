@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe - Professional Web Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #6EE7B7, #3B82F6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .project-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            cursor: pointer;
+        }
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .contact-form input, .contact-form textarea {
+            border-radius: 0.5rem;
+            padding: 0.75rem;
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            color: #c9d1d9;
+        }
+        .contact-form input:focus, .contact-form textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-[#0d1117] text-gray-300">
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-[#0d1117] bg-opacity-90 backdrop-blur-sm shadow-lg">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-gradient">John Doe</a>
+            <div class="flex space-x-6 text-sm font-semibold">
+                <a href="#about" class="hover:text-white transition-colors duration-200">About</a>
+                <a href="#projects" class="hover:text-white transition-colors duration-200">Projects</a>
+                <a href="#contact" class="hover:text-white transition-colors duration-200">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4">
+
+        <!-- Home Section -->
+        <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center">
+            <div class="flex flex-col items-center">
+                <img src="https://placehold.co/150x150/161b22/c9d1d9?text=JD" alt="John Doe" class="rounded-full shadow-lg border-4 border-[#3b82f6] mb-6">
+                <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white mb-4">
+                    <span class="text-gradient">John Doe</span>
+                </h1>
+                <p class="text-xl sm:text-2xl font-medium text-gray-400 mb-8 max-w-2xl">
+                    I build exceptional, high-performance web applications with a focus on clean code and delightful user experiences.
+                </p>
+                <a href="#projects" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-lg transform transition-transform duration-300 hover:scale-105">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">About Me</h2>
+            <div class="max-w-4xl mx-auto space-y-8">
+                <p class="text-lg text-gray-400 leading-relaxed">
+                    Hello! I'm John, a passionate web developer with 5+ years of experience crafting dynamic and user-centric websites and applications. My expertise lies in building responsive, scalable, and secure solutions using modern front-end and back-end technologies. I am a firm believer in the power of clean, modular code and the importance of collaborative problem-solving.
+                </p>
+                <p class="text-lg text-gray-400 leading-relaxed">
+                    I have a strong foundation in <strong class="text-white">JavaScript</strong>, and I specialize in the <strong class="text-white">MERN stack</strong> (MongoDB, Express, React, Node.js). I'm always eager to learn new technologies and improve my skills, whether it's by exploring new frameworks or contributing to open-source projects.
+                </p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">My Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project 1 -->
+                <div class="project-card bg-[#161b22] rounded-xl shadow-lg border border-[#30363d] overflow-hidden">
+                    <img src="https://placehold.co/600x400/161b22/c9d1d9?text=Project+1" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">E-commerce Platform</h3>
+                        <p class="text-gray-400 mb-4 text-sm">A full-stack e-commerce site with user authentication, a product catalog, and a checkout system.</p>
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold mb-4">
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">React</span>
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">Node.js</span>
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">MongoDB</span>
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">Express</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-blue-500 hover:text-blue-400 transition-colors duration-200">
+                                <span class="text-sm">Live Demo</span>
+                                <!-- Live Demo Icon SVG -->
+                                <svg class="inline-block h-4 w-4 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M11 3a1 1 0 100 2h3.293l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z"></path><path d="M12 14a1 1 0 00-1-1H7a1 1 0 00-1 1v2a1 1 0 001 1h2a1 1 0 001-1v-2z"></path></svg>
+                            </a>
+                            <a href="#" class="text-blue-500 hover:text-blue-400 transition-colors duration-200">
+                                <span class="text-sm">GitHub Repo</span>
+                                <!-- GitHub Icon SVG -->
+                                <svg class="inline-block h-4 w-4 ml-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a8 8 0 00-8 8c0 3.99 2.583 7.35 6.166 8.52.45.08.6-.2.6-.45v-1.54c-2.52.55-3.05-1.22-3.05-1.22-.41-1.05-.99-1.33-.99-1.33-.82-.56.06-.55.06-.55.91.06 1.4 1.15 1.4 1.15.82 1.4 2.15 1 2.68.76.08-.59.32-.99.58-1.22-2.04-.23-4.18-1.02-4.18-4.52 0-1 .35-1.8.92-2.42-.09-.23-.4-1.14.09-2.39 0 0 .75-.24 2.47 1.13A8.67 8.67 0 0110 4.14c.83 0 1.67.12 2.47.36 1.72-1.37 2.47-1.13 2.47-1.13.49 1.25.18 2.16.09 2.39.57.62.92 1.42.92 2.42 0 3.51-2.14 4.29-4.18 4.52.34.3.64.9.64 1.8v2.75c0 .25.15.53.6.45C17.417 17.35 20 13.99 20 10a8 8 0 00-8-8z" clip-rule="evenodd"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card bg-[#161b22] rounded-xl shadow-lg border border-[#30363d] overflow-hidden">
+                    <img src="https://placehold.co/600x400/161b22/c9d1d9?text=Project+2" alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Social Media Dashboard</h3>
+                        <p class="text-gray-400 mb-4 text-sm">A data visualization tool to track social media metrics and user engagement.</p>
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold mb-4">
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">Vue.js</span>
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">Firebase</span>
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">Chart.js</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-blue-500 hover:text-blue-400 transition-colors duration-200">
+                                <span class="text-sm">Live Demo</span>
+                                <svg class="inline-block h-4 w-4 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M11 3a1 1 0 100 2h3.293l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z"></path><path d="M12 14a1 1 0 00-1-1H7a1 1 0 00-1 1v2a1 1 0 001 1h2a1 1 0 001-1v-2z"></path></svg>
+                            </a>
+                            <a href="#" class="text-blue-500 hover:text-blue-400 transition-colors duration-200">
+                                <span class="text-sm">GitHub Repo</span>
+                                <svg class="inline-block h-4 w-4 ml-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a8 8 0 00-8 8c0 3.99 2.583 7.35 6.166 8.52.45.08.6-.2.6-.45v-1.54c-2.52.55-3.05-1.22-3.05-1.22-.41-1.05-.99-1.33-.99-1.33-.82-.56.06-.55.06-.55.91.06 1.4 1.15 1.4 1.15.82 1.4 2.15 1 2.68.76.08-.59.32-.99.58-1.22-2.04-.23-4.18-1.02-4.18-4.52 0-1 .35-1.8.92-2.42-.09-.23-.4-1.14.09-2.39 0 0 .75-.24 2.47 1.13A8.67 8.67 0 0110 4.14c.83 0 1.67.12 2.47.36 1.72-1.37 2.47-1.13 2.47-1.13.49 1.25.18 2.16.09 2.39.57.62.92 1.42.92 2.42 0 3.51-2.14 4.29-4.18 4.52.34.3.64.9.64 1.8v2.75c0 .25.15.53.6.45C17.417 17.35 20 13.99 20 10a8 8 0 00-8-8z" clip-rule="evenodd"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card bg-[#161b22] rounded-xl shadow-lg border border-[#30363d] overflow-hidden">
+                    <img src="https://placehold.co/600x400/161b22/c9d1d9?text=Project+3" alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Task Management App</h3>
+                        <p class="text-gray-400 mb-4 text-sm">A simple, yet powerful, tool for managing personal and team tasks with drag-and-drop functionality.</p>
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold mb-4">
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">Next.js</span>
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">TypeScript</span>
+                            <span class="bg-gray-700 text-gray-200 px-2 py-1 rounded-full">Prisma</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-blue-500 hover:text-blue-400 transition-colors duration-200">
+                                <span class="text-sm">Live Demo</span>
+                                <svg class="inline-block h-4 w-4 ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M11 3a1 1 0 100 2h3.293l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z"></path><path d="M12 14a1 1 0 00-1-1H7a1 1 0 00-1 1v2a1 1 0 001 1h2a1 1 0 001-1v-2z"></path></svg>
+                            </a>
+                            <a href="#" class="text-blue-500 hover:text-blue-400 transition-colors duration-200">
+                                <span class="text-sm">GitHub Repo</span>
+                                <svg class="inline-block h-4 w-4 ml-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a8 8 0 00-8 8c0 3.99 2.583 7.35 6.166 8.52.45.08.6-.2.6-.45v-1.54c-2.52.55-3.05-1.22-3.05-1.22-.41-1.05-.99-1.33-.99-1.33-.82-.56.06-.55.06-.55.91.06 1.4 1.15 1.4 1.15.82 1.4 2.15 1 2.68.76.08-.59.32-.99.58-1.22-2.04-.23-4.18-1.02-4.18-4.52 0-1 .35-1.8.92-2.42-.09-.23-.4-1.14.09-2.39 0 0 .75-.24 2.47 1.13A8.67 8.67 0 0110 4.14c.83 0 1.67.12 2.47.36 1.72-1.37 2.47-1.13 2.47-1.13.49 1.25.18 2.16.09 2.39.57.62.92 1.42.92 2.42 0 3.51-2.14 4.29-4.18 4.52.34.3.64.9.64 1.8v2.75c0 .25.15.53.6.45C17.417 17.35 20 13.99 20 10a8 8 0 00-8-8z" clip-rule="evenodd"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Get in Touch</h2>
+            <div class="max-w-xl mx-auto">
+                <form id="contactForm" class="contact-form space-y-4">
+                    <input type="text" name="name" placeholder="Your Name" required class="w-full">
+                    <input type="email" name="email" placeholder="Your Email" required class="w-full">
+                    <textarea name="message" rows="5" placeholder="Your Message" required class="w-full"></textarea>
+                    <div class="flex justify-center">
+                        <button type="submit" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-lg transform transition-transform duration-300 hover:scale-105">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+                <div id="messageBox" class="mt-4 hidden p-4 rounded-lg text-center font-semibold transition-all duration-300"></div>
+                <div class="mt-8 flex justify-center space-x-6">
+                    <a href="https://linkedin.com" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.768s.784-1.768 1.75-1.768 1.75.79 1.75 1.768-.784 1.768-1.75 1.768zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.819-.261.819-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.495.998.108-.778.418-1.305.762-1.604-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.464-2.381 1.229-3.22-.124-.3-.538-1.52.117-3.179 0 0 1-.322 3.3.945.959-.266 1.96-.399 2.96-.399s2.001.133 2.96.399c2.3-1.267 3.298-.945 3.298-.945.655 1.659.24 2.879.118 3.179.766.839 1.229 1.91 1.229 3.22 0 4.61-2.801 5.626-5.476 5.923.421.36.816 1.096.816 2.218v3.293c0 .319.219.694.823.575 4.767-1.59 8.204-6.088 8.204-11.385 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="mailto:johndoe@email.com" class="text-gray-400 hover:text-white transition-colors duration-200">
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-6.623 5.688v-13.617l6.623 7.929zm.627-.929l6.35 4.976 6.35-4.976 5.673 8.078h-18.046l5.673-8.078zm11.377-3.929l6.623-5.688v13.617l-6.623-7.929z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-6 text-gray-500 text-sm border-t border-gray-800 mt-12">
+        <p>&copy; 2024 John Doe. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const contactForm = document.getElementById('contactForm');
+            const messageBox = document.getElementById('messageBox');
+
+            contactForm.addEventListener('submit', function(event) {
+                event.preventDefault(); // Prevent form from submitting normally
+
+                // In a real application, you would send this data to a server.
+                // For this portfolio, we'll just show a success message.
+                
+                messageBox.classList.remove('hidden');
+                messageBox.classList.remove('bg-red-500', 'text-white');
+                messageBox.classList.add('bg-green-500', 'text-white');
+                messageBox.textContent = 'Message sent successfully! I will get back to you shortly.';
+
+                // Clear the form after a short delay
+                setTimeout(() => {
+                    contactForm.reset();
+                    messageBox.classList.add('hidden');
+                }, 3000);
+            });
+        });
+    </script>
+</body>
+</html>
